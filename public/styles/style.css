@@ -1,0 +1,228 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+@import url('https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: black;
+    font-family: "Asap Sharp", sans-serif;
+}
+
+.header {
+    border-bottom: solid 3px #00CED1;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+}
+
+li  {
+    color: yellow;
+    font-weight: 900;
+    list-style-type: none;
+    padding: 20px;
+    text-decoration: none
+}
+
+a  {
+    color: yellow;
+    font-weight: 900;
+    list-style-type: none;
+    padding: 20px;
+    text-decoration: none
+}
+
+.titulo {
+    color: #00CED1;
+    font-weight: 900;
+}
+
+ .banner {
+    width: 100%;
+    height: 500px;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+}
+ 
+.banner .container  {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.banner p {
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    padding-right: 150px;
+}
+
+.social  {
+    background-color: white;
+}
+
+.boxes {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.boxes img {
+    width: 100px;
+    height: 100px; 
+    display: flex;
+    justify-content:center; 
+}
+
+.boxes h4 {
+    color: red;
+}
+
+.box p {
+  text-align: center;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.footer {
+    background-color: #00CED1;
+    display: flex;
+    justify-content: center;
+}
+
+.footer .container  {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.footer h4 {
+    color: white;
+}
+
+/* login */
+
+.login {
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-login {
+    background-color: #e7e4e4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    border-radius: 8px;
+}
+
+.card-login span {
+    color: red;
+}
+
+.card-login h2 {
+    color: red;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    font-weight: bold;
+    margin-top:8px;
+    margin-bottom:16px;
+}
+
+.campo input {
+    width: 400px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+    border: solid 2px #00CED1;
+    border-radius: 6px;
+    text-align: center;
+}
+
+
+ .botao {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 6px;
+    width: 60px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* cadastro */
+
+.card-cadastro {
+    background-color: #e7e4e4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: fit-content;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    border-radius: 8px;
+}
+
+.card-cadastro .botao {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100px;
+}
+
+.card-cadastro span {
+    color: red;
+}
+
+.card-cadastro h2 {
+    color: red;
+}
+
+.simulador .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+
+.simulador h2 {
+    color: yellow;
+}
